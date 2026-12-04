@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header class="topnav">
+            <a href="#inicio" class="logo">DOCUMENTACIÓN</a>
+            <a class="burger" href="#menu">
+                <img src="media/menu.svg" alt="Menú">
+            </a>
+            <nav>
+                <ul class="menu" id="menu">
+                    <li><a href="#elCaso">SOBRE EL CASO</a></li>
+                    <li><a href="#analsis">ANÁLISIS DE REFERENCIA</a></li>
+                    <li><a href="#variables">VARIABLES DEL SISTEMA</a></li>
+                    <li><a href="#componentes">INVENTARIO DE COMPONENTES</a></li>
+                    <li><a href="#desiciones">DESICIONES TÉCNICAS</a></li>
+                    <a class="cerrar" href="#">
+                        <img src="media/close.svg" alt="Cerrar">
+                    </a>
+                </ul>
+            </nav>
+        </header>
+        <section id="inicio">
+            <h1>Documentación del Sistema de Diseño</h1>
+        </section>
+        <section id="elCaso">
+            <h2>Sobre el caso</h2>
+            <p>La causa que elegí es la visibilización y el debate en torno a la derogación de la Ley 26.737 (Ley de Tierras Rurales) en Argentina. Esta normativa establece límites a la compra de tierras por parte de extranjeros con el fin de preservar la soberanía territorial y los recursos estratégicos. Al ser un tema de vital importancia para el futuro del país, mi objetivo fue centralizar la información y fomentar la participación ciudadana.</p>
+            <p>El sitio está dirigido a la ciudadanía argentina promedio, así como a cualquier persona interesada en interiorizarse sobre la problemática. Busqué que sea accesible a la mayor cantidad de personas posible, indiferentemente de sus conocimientos previos.</p>
+            <p>El objetivo de la presencia web es informar, visibilizar y convocar. La página busca sintetizar datos complejos, explicar el marco legal, y presentar las posturas del debate para que el usuario pueda formarse una opinión crítica y, a su vez, ofrece herramientas para la acción ciudadana.</p>
+        </section>
+        <section id="analisis">
+            <h2>Análisis de referencia</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer eu justo nec libero posuere dictum eu et lectus. Praesent accumsan metus dui, in mollis lorem porttitor sit amet. Integer sed dictum metus. Mauris et ipsum vel mi varius pharetra. Praesent in ultrices nulla. Nullam a mi in nibh hendrerit lacinia sed non nisi. Aliquam eu aliquam leo. Duis molestie lacus nisl, at pellentesque nunc pretium eget. Suspendisse efficitur nibh nunc. Morbi vulputate nulla egestas, lobortis ante vel, viverra arcu. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean sed rutrum arcu. Curabitur a dui sodales, fermentum magna ac, commodo ipsum. </p>
+        </section>
+        <section id="variables">
+            <h2>Variables del sistema</h2>
+            <section class="paleta">
+                <h3>Paleta de colores</h3>
+                <article class="muestrario">
+                    <div class="color oscuro-primario">
+                        <div class="sample"></div>
+                        <p>--color-oscuro-primario</p>
+                        <p>#430500</p>
+                    </div>
+                    <div class="color oscuro-primario-transp">
+                        <div class="sample"></div>
+                        <p>--color-oscuro-primario-transp</p>
+                        <p>rgba(67, 5, 0, 0.3)</p>
+                    </div>
+                    <div class="color background">
+                        <div class="sample"></div>
+                        <p>--color-background</p>
+                        <p>#F3F0E6</p>
+                    </div>
+                    <div class="color texto-base">
+                        <div class="sample"></div>
+                        <p>--color-texto-base</p>
+                        <p>#160805</p>
+                    </div>
+                    <div class="color acento">
+                        <div class="sample"></div>
+                        <p>--color-acento</p>
+                        <p>#344C3B</p>
+                    </div>
+                    <div class="color acento-transp">
+                        <div class="sample"></div>
+                        <p>--color-acento-transp</p>
+                        <p>rgba(52, 76, 59, 0.3)</p>
+                    </div>
+                    <div class="color neutro-claro">
+                        <div class="sample"></div>
+                        <p>--color-neutro-claro</p>
+                        <p>#ffffff</p>
+                    </div>
+                </article>
+            </section>
+            <section class="escala-tipografica">
+                <h3>Escala tipográfica</h3>
+                <article class="muestrario">
+                    <div class="titulos">
+                        <h1 class="sample tipografia">El veloz murciélago hindú comía feliz cardillo y kiwi.</h1>
+                        <p>--fuente-tam-titulos</p>
+                        <p>3rem</p>
+                    </div>
+                    <div class="subtitulos">
+                        <h2 class="sample tipografia">El veloz murciélago hindú comía feliz cardillo y kiwi.</h2    >
+                        <p>--fuente-tam-subtitulos</p>
+                        <p>1.5rem</p>
+                    </div>
+                    <div class="parrafos">
+                        <p class="sample tipografia">El veloz murciélago hindú comía feliz cardillo y kiwi.</p>
+                        <p>--fuentes-tam-parrafos</p>
+                        <p>1rem</p>
+                    </div>
+                </article>
+            </section>
+        </section>
+        <section id="componentes">
+            <h2>Inventario de componentes</h2>
+            <section class="seccion-atomos">
+                <h3>Átomos</h3>
+                <div class="muestrario atomos">
+                    <div class="muestra-logo">
+                        <a class="logo sample">LOREM<span> / </span>IPSUM</a>
+                        <p>class="logo"</p>
+                    </div>
+                    <div class="muestra-titulo">
+                        <h1 class="titulo-principal sample">Lorem ipsum</h1>
+                        <p>class="titulo-principal"</p>
+                    </div>
+                    <div class="muestra-antetitulo">
+                        <p class="antetitulo sample">00 / LOREM IPSUM</p>
+                        <p>class="antetitulo"</p>
+                    </div>
+                </div>
+            </section>
+            <section class="seccion-moleculas">
+                <h3>Moléculas</h3>
+                <p>La molécula principal desarrollada es la navegación principal, como se puede ver reutilizada en la parte superior de esta página. El nombre de la clase es "menu".</p>
+            </section>
+            <section class="seccion-organismos">
+                <h3>Organismos</h3>
+                <section class="cont-carrusel">
+                        <ul class="carrusel">
+                            <li class="item figuras">
+                                <img src="media/placeholder-img.png" alt="Una imagen de prueba">
+                                <h3>Lorem ipsum</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam est lacus, porttitor id dignissim vitae, tincidunt sit amet nunc. Fusce ut posuere justo. Vestibulum semper mauris nunc, ut dignissim erat dapibus rhoncus. Pellentesque non vestibulum est, vulputate gravida sem. Curabitur auctor hendrerit auctor.</p>
+                                <p class="fuente">Fuente: https://www.lipsum.com</p>
+                            </li>
+                            <li class="item figuras">
+                                <img src="media/placeholder-img.png" alt="Una imagen de prueba">
+                                <h3>Lorem ipsum</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam est lacus, porttitor id dignissim vitae, tincidunt sit amet nunc. Fusce ut posuere justo. Vestibulum semper mauris nunc, ut dignissim erat dapibus rhoncus. Pellentesque non vestibulum est, vulputate gravida sem. Curabitur auctor hendrerit auctor.</p>
+                                <p class="fuente">Fuente: https://www.lipsum.com</p>
+                            </li>
+                            <li class="item figuras">
+                                <img src="media/placeholder-img.png" alt="Una imagen de prueba">
+                                <h3>Lorem ipsum</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam est lacus, porttitor id dignissim vitae, tincidunt sit amet nunc. Fusce ut posuere justo. Vestibulum semper mauris nunc, ut dignissim erat dapibus rhoncus. Pellentesque non vestibulum est, vulputate gravida sem. Curabitur auctor hendrerit auctor.</p>
+                                <p class="fuente">Fuente: https://www.lipsum.com</p>
+                            </li>
+                            <li class="item figuras">
+                                <img src="media/placeholder-img.png" alt="Una imagen de prueba">
+                                <h3>Lorem ipsum</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam est lacus, porttitor id dignissim vitae, tincidunt sit amet nunc. Fusce ut posuere justo. Vestibulum semper mauris nunc, ut dignissim erat dapibus rhoncus. Pellentesque non vestibulum est, vulputate gravida sem. Curabitur auctor hendrerit auctor.</p>
+                                <p class="fuente">Fuente: https://www.lipsum.com</p>
+                            </li>
+                            <li class="item figuras">
+                                <img src="media/placeholder-img.png" alt="Una imagen de prueba">
+                                <h3>Lorem ipsum</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam est lacus, porttitor id dignissim vitae, tincidunt sit amet nunc. Fusce ut posuere justo. Vestibulum semper mauris nunc, ut dignissim erat dapibus rhoncus. Pellentesque non vestibulum est, vulputate gravida sem. Curabitur auctor hendrerit auctor.</p>
+                                <p class="fuente">Fuente: https://www.lipsum.com</p>
+                            </li>
+                        </ul>
+                    </section>
+                    <p>class="cont-carrusel"</p>
+            </section>
+        </section>
+        <section id="desiciones">
+            <h2>Desiciones técnicas</h2>
+            <h3>¿Cómo se estructuró la grilla principal?</h3>
+            <p>La grilla principal se estructuró con CSS Grid, adaptada según la informacióna relevar. En desktop, se extiende hasta 3 columnas, mientras que en mobile se limita a 1 columna máximo.</p>
+            <h3>¿Qué componente usa container queries y por qué?</h3>
+            <p>Los únicos componentes que no utilizan container queries son el FAQ y el footer. Esto se debe a las propiedades inherentes de los elementos que abarcan: el FAQ está compuesto por elementos Details, los cuales son mejor utilizados en una columna; y el footer solo contiene un poco de texto y algunos links, repartido de tal manera que no hace falta adaptarlos a desktop.</p>
+            <h3>¿Qué aspecto del sistema fue más dificil de resolver?</h3>
+            <p>El organismo de carrusel sin duda fue el más dificil. En un principio lo desarrollé utilizando los pseudo elementos "::scroll-button()" y "::scroll-marker", ya que no tenemos acceso a Javascript, pero luego llegué a conocer que estos pseudo elementos tenían un gran problema de compatibilidad con varios navegadores, por lo cual decidí simplificar el carrusel. </p>
+        </section>
+    </main>
+</body>
+</html>
